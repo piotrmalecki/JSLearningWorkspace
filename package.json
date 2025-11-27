@@ -1,0 +1,12 @@
+{
+  "name": "js-recruitment-questions",
+  "version": "1.0.0",
+  "description": "JavaScript common recruitment questions and concepts",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --version"
+  },
+  "keywords": ["javascript", "interview", "recruitment", "learning"],
+  "author": "",
+  "license": "MIT"
+}
